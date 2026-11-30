@@ -1,0 +1,116 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+#root{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.5s ease;
+}
+/* Light Theme */
+#root.Light{
+    background-color: white;
+}
+#display{
+    height: 60%;
+    width: 30%;
+    background-color:  #4545454f;
+    border-radius: 15%;
+    box-shadow: 1px 1px 10px silver;
+    display: grid;
+    grid-template-rows: 3fr 1fr 1fr;
+    grid-template-columns: repeat(3,1fr);
+    overflow: hidden;
+    transition: background-color 0.5s ease;
+}
+#root.Light #display{
+    background-color:#f5f5f5;
+    box-shadow: 1px 1px 10px silver;
+    border: 1px solid black;
+}
+#time{
+    grid-row: 1/2;
+    grid-column: 1/4;
+    text-align: center;
+    align-content: center;
+    color: white;
+    transition: color 0.5s ease;
+}
+#root.Light #time{
+    color: black;
+}
+#start{
+    grid-row: 2/3;
+    grid-column: 1/2;
+    width: 50%;
+    height: 50%;
+    border-radius: 15px;
+    border: none;
+    align-self: center;
+    justify-self:center;
+    box-shadow: 0.25px 0.25px 5px silver;
+    transition: background-color 0.5s ease;
+}
+#root.Light #start{
+    background-color: rgb(11, 99, 11);
+    color: white;
+}
+#stop{
+    grid-row: 2/3;
+    grid-column: 2/3;
+    width: 50%;
+    height: 50%;
+    border-radius: 15px;
+    border: none;
+    align-self: center;
+    justify-self:center;
+    box-shadow: 0.25px 0.25px 5px silver;
+    transition: background-color 0.5s ease;
+}
+#root.Light #stop{
+    background-color:  rgba(214, 33, 33, 0.95);
+    color: white;
+}
+#reset{
+        width: 50%;
+    height: 50%;
+    border-radius: 15px;
+    border: none;
+    align-self: center;
+    justify-self:center;
+    box-shadow: 0.25px 0.25px 5px silver;
+    transition: background-color 0.5s ease;
+}
+#root.Light #reset{
+    background-color:  rgb(255, 202, 28);
+    color: white;
+}
+#theme{
+    grid-row: 3/4;
+    grid-column: 1/4;
+    width: 30%;
+    height: 50%;
+    border-radius: 15px;
+    border: none;
+    align-self: center;
+    justify-self:center;
+    box-shadow: 1px 1px 5px silver;
+    transition: background-color 0.5s ease;
+}
+#root.Light #theme{
+    background-color:  rgba(0, 0, 0, 0.95);
+    color: white;
+}
+
+button:hover{
+    transform: translateY(-2px);
+    cursor: pointer;
+}
+button:active{
+    transform: scale(0.94);
+}
