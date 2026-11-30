@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Income Tax Calc</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div id="root">
+    <div id="content">
+        <h1 id="title">Multi Purpose Calculator</h1>
+        <div id="fnumber">
+             <label for="first">First Number : </label>
+            <input type="text" id="first">
+        </div>
+       
+        <div id="snumber">
+        <label for="second">Second Number : </label>
+        <input type="text" id="second">
+        </div>
+        <div id="options">
+        <p>Choose an Operator : </p>
+        <select name="Process" id="operators">
+        <option value=""></option>
+        <option value="add">+</option>
+        <option value="subtract">-</option>
+        <option value="multiply">*</option>
+        <option value="divide">/</option>
+        <option value="modulo">%</option>
+        </select>
+        </div>
+        <p id="ans">Answer : </p>
+        <div id="calculate">
+            <button id="calc" type="submit">
+            Calculate
+        </button>
+        </div>
+        
+        </div>
+        
+    </div>
+   
+    <script src="script.js"></script>
+</body>
+</html>
