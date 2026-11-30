@@ -1,0 +1,30 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+#root{
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+
+}
+#content{
+    border-radius: 15px;
+    border: none;
+    box-shadow: 1px 1px 10px silver;
+    height: 70%;
+    width: 35%;
+    display: grid;
+    text-align: center;
+    padding: 25px;
+}
+#check{
+    color: red;
+    font-size: 2rem;
+    font-family:cursive;
+}
