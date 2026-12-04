@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini-Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <p id="header">Rock Paper Scissors</p>
+
+    <div id="scoretarget">
+        <div class="boxshadow">
+        <p>You</p>
+        <p id="bigdaddy">0</p>
+        </div>
+        <div class="boxshadow">
+        <p>Draw</p>
+        <p id="drawbaby">0</p>
+        </div>
+        <div class="boxshadow">
+        <p>PC</p>
+        <p id="loose">0</p>
+        </div>
+        
+    </div>
+    
+
+    <div id="output">
+      <div id="shadow">  <div class="response" id="score"><p>You</p><p id="showop" class="guess"></p> </div>
+        <p  class="response" id="versus">VS</p>
+        <div  class="response" id="ai"><p>Computer 🤖</p>
+        <p class="guess" id="pcmove"></p>
+    </div>
+</div>
+    </div>
+    
+
+
+    <p id="babu">Choose Your Move</p>
+    <div id="options">
+        <div id="rock" class="select"><p class="moves">✊</p><p>Rock</p></div>
+        <div id="paper" class="select"><p class="moves">🤚</p><p>Paper</p></div>
+        <div id="scissor" class="select"><p class="moves">✌️</p><p>Scissor</p></div>
+      
+
+    </div>
+    <h1 id="display"></h1>
+    <script src="script.js"></script>
+</body>
+</html>
