@@ -6,6 +6,7 @@ increment.addEventListener("click",()=>{
     counter.textContent=Number(counter.textContent)+1
 })
 decrement.addEventListener("click",()=>{
+    
     if(counter.textContent==0){
         return;
     }
