@@ -2,7 +2,6 @@ const counter=document.getElementById("counts")
 const increment=document.getElementById("increment")
 const decrement=document.getElementById("decrement")
 const refresh=document.getElementById("refresh")
-
 increment.addEventListener("click",()=>{
     counter.textContent=Number(counter.textContent)+1
 })
