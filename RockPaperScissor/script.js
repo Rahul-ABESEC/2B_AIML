@@ -3,7 +3,7 @@ function opponent(){
     if(randomNum==1){
         return "✊"
     }
-        
+    
     else if(randomNum==2){
         return "🤚"
     }
