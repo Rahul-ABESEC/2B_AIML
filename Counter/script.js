@@ -10,6 +10,7 @@ decrement.addEventListener("click",()=>{
         return;
     }
     counter.textContent=Number(counter.textContent)-1
+    
 })
 refresh.addEventListener("click",()=>{
     counter.textContent=0
